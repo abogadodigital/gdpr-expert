@@ -1,0 +1,19 @@
+{
+  "name": "gdpr-expert",
+  "owner": {
+    "name": "Joel A. Gómez Treviño",
+    "url": "https://github.com/abogadodigital"
+  },
+  "plugins": [
+    {
+      "name": "gdpr-expert",
+      "source": "./",
+      "description": "Plugin de consulta y análisis del Reglamento (UE) 2016/679 (RGPD/GDPR): 99 artículos, 173 considerandos, búsqueda de jurisprudencia del TJUE, normativa conexa y guía de aplicabilidad territorial para abogados de América Latina.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Joel A. Gómez Treviño"
+      },
+      "license": "CC-BY-NC-SA-4.0"
+    }
+  ]
+}

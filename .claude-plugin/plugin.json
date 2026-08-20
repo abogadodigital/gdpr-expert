@@ -1,0 +1,22 @@
+{
+  "name": "gdpr-expert",
+  "version": "0.1.0",
+  "description": "Plugin de consulta y análisis del Reglamento (UE) 2016/679 (RGPD/GDPR): texto íntegro de los 99 artículos organizados en 8 corpus funcionales por capítulo, los 173 considerandos como apoyo interpretativo, búsqueda en vivo de jurisprudencia del TJUE, análisis de normativa conexa, guía de aplicabilidad territorial para abogados de cualquier país de América Latina, y material docente. Proyecto de referencia jurídicamente neutro, sin identidad de marca.",
+  "author": {
+    "name": "Joel A. Gómez Treviño"
+  },
+  "homepage": "https://github.com/abogadodigital/GDPR-Expert",
+  "repository": "https://github.com/abogadodigital/GDPR-Expert",
+  "license": "CC-BY-NC-SA-4.0",
+  "keywords": [
+    "GDPR",
+    "RGPD",
+    "Reglamento (UE) 2016/679",
+    "protección de datos personales",
+    "Unión Europea",
+    "privacidad",
+    "TJUE",
+    "América Latina",
+    "transferencias internacionales de datos"
+  ]
+}
